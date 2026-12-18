@@ -1,494 +1,60 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-17",
   "market_bullish": true,
   "market_crash": false,
   "market_trend_up": false,
-  "market_score": 59,
-  "taiex_close": 38437.37890625,
+  "market_score": 41,
+  "taiex_close": 38267.23046875,
   "reasons": [
-    "DIF210=220>0",
-    "MACD四箭頭=3"
+    "DIF210=224>0"
   ],
   "market_assessment": {
-    "score": 59,
-    "arrows": 3,
-    "dif210": 220.4,
+    "score": 41,
+    "arrows": 2,
+    "dif210": 223.6,
     "adx300": 11.3,
-    "rsi60": 41.6,
-    "wr50": -76.3,
+    "rsi60": 42.4,
+    "wr50": -77.4,
     "market_bullish": true,
     "market_crash": false,
     "market_trend_up": false,
     "reasons": [
-      "DIF210=220>0",
-      "MACD四箭頭=3"
+      "DIF210=224>0"
     ],
-    "taiex_close": 38437.37890625
+    "taiex_close": 38267.23046875
   },
   "scanned_count": 533,
   "buy_count": 30,
   "sell_count": 0,
   "signals": [
     {
-      "ticker": "1210",
-      "name": "大成",
-      "date": "2026-12-18",
-      "score": 83,
-      "close": 52.4,
-      "dist_ma20": 1.5,
-      "rsi14": 57.54,
-      "quality": 83,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX25",
-        "拉回MA20",
-        "RSI48"
-      ]
-    },
-    {
-      "ticker": "1216",
-      "name": "統一",
-      "date": "2026-12-18",
+      "ticker": "1339",
+      "name": "昭輝",
+      "date": "2026-12-17",
       "score": 78,
-      "close": 77.2,
-      "dist_ma20": -0.17,
-      "rsi14": 49.25,
+      "close": 37.25,
+      "dist_ma20": 0.22,
+      "rsi14": 43.94,
       "quality": 78,
       "bonus": 3,
       "arrows": 3,
       "signal": "BUY",
       "details": [
         "MACD3箭",
-        "ADX21",
+        "ADX25",
         "拉回MA20",
         "RSI44"
       ]
     },
     {
-      "ticker": "1529",
-      "name": "樂事綠能",
-      "date": "2026-12-18",
+      "ticker": "1466",
+      "name": "聚隆",
+      "date": "2026-12-17",
       "score": 78,
-      "close": 11.0,
-      "dist_ma20": -0.02,
-      "rsi14": 43.53,
-      "quality": 78,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX29",
-        "拉回MA20",
-        "RSI46"
-      ]
-    },
-    {
-      "ticker": "5007",
-      "name": "三星",
-      "date": "2026-12-18",
-      "score": 78,
-      "close": 55.9,
-      "dist_ma20": 0.5,
-      "rsi14": 51.68,
-      "quality": 78,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX31",
-        "拉回MA20",
-        "RSI57"
-      ]
-    },
-    {
-      "ticker": "1339",
-      "name": "昭輝",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 37.55,
-      "dist_ma20": 0.99,
-      "rsi14": 45.57,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX26",
-        "拉回MA20",
-        "RSI45"
-      ]
-    },
-    {
-      "ticker": "1503",
-      "name": "士電",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 166.5,
-      "dist_ma20": 3.95,
-      "rsi14": 54.15,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX29",
-        "拉回MA20",
-        "RSI49"
-      ]
-    },
-    {
-      "ticker": "2013",
-      "name": "中鋼構",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 38.8,
-      "dist_ma20": -0.42,
-      "rsi14": 43.73,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX34",
-        "拉回MA20",
-        "RSI53"
-      ]
-    },
-    {
-      "ticker": "2382",
-      "name": "廣達",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 281.0,
-      "dist_ma20": 4.42,
-      "rsi14": 52.89,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX30",
-        "拉回MA20",
-        "RSI35"
-      ]
-    },
-    {
-      "ticker": "3013",
-      "name": "晟銘電",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 63.9,
-      "dist_ma20": 4.3,
-      "rsi14": 49.75,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX28",
-        "拉回MA20",
-        "RSI50"
-      ]
-    },
-    {
-      "ticker": "3041",
-      "name": "揚智",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 17.0,
-      "dist_ma20": -1.45,
-      "rsi14": 43.82,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX26",
-        "拉回MA20",
-        "RSI48"
-      ]
-    },
-    {
-      "ticker": "3062",
-      "name": "建漢",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 17.65,
-      "dist_ma20": 6.18,
-      "rsi14": 52.71,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX29",
-        "拉回MA20",
-        "RSI53"
-      ]
-    },
-    {
-      "ticker": "3528",
-      "name": "安馳",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 61.0,
-      "dist_ma20": 2.43,
-      "rsi14": 46.49,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX22",
-        "拉回MA20",
-        "RSI51"
-      ]
-    },
-    {
-      "ticker": "3550",
-      "name": "聯穎",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 16.4,
-      "dist_ma20": 2.76,
-      "rsi14": 48.34,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX22",
-        "拉回MA20",
-        "RSI51"
-      ]
-    },
-    {
-      "ticker": "3607",
-      "name": "谷崧",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 11.4,
-      "dist_ma20": 7.78,
-      "rsi14": 53.85,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX28",
-        "拉回MA20",
-        "RSI49"
-      ]
-    },
-    {
-      "ticker": "4915",
-      "name": "致伸",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 43.2,
-      "dist_ma20": 0.06,
-      "rsi14": 40.37,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX27",
-        "拉回MA20",
-        "RSI45"
-      ]
-    },
-    {
-      "ticker": "4935",
-      "name": "茂林-KY",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 26.5,
-      "dist_ma20": -0.83,
-      "rsi14": 40.41,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX30",
-        "拉回MA20",
-        "RSI52"
-      ]
-    },
-    {
-      "ticker": "6206",
-      "name": "飛捷",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 129.0,
-      "dist_ma20": 16.98,
-      "rsi14": 65.43,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX27",
-        "拉回MA20",
-        "RSI46"
-      ]
-    },
-    {
-      "ticker": "6541",
-      "name": "泰福-KY",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 23.95,
-      "dist_ma20": 2.78,
-      "rsi14": 44.27,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX28",
-        "拉回MA20",
-        "RSI54"
-      ]
-    },
-    {
-      "ticker": "6771",
-      "name": "平和環保-創",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 33.9,
+      "close": 13.55,
       "dist_ma20": 0.52,
-      "rsi14": 43.32,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX28",
-        "拉回MA20",
-        "RSI43"
-      ]
-    },
-    {
-      "ticker": "6914",
-      "name": "阜爾運通",
-      "date": "2026-12-18",
-      "score": 72,
-      "close": 105.5,
-      "dist_ma20": -0.52,
-      "rsi14": 44.79,
-      "quality": 72,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "ADX36",
-        "拉回MA20",
-        "RSI43"
-      ]
-    },
-    {
-      "ticker": "1445",
-      "name": "大宇",
-      "date": "2026-12-18",
-      "score": 70,
-      "close": 9.19,
-      "dist_ma20": -0.84,
-      "rsi14": 47.26,
-      "quality": 70,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "拉回MA20",
-        "RSI47"
-      ]
-    },
-    {
-      "ticker": "3588",
-      "name": "通嘉",
-      "date": "2026-12-18",
-      "score": 70,
-      "close": 42.45,
-      "dist_ma20": 1.56,
-      "rsi14": 52.31,
-      "quality": 70,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "拉回MA20",
-        "RSI47"
-      ]
-    },
-    {
-      "ticker": "6776",
-      "name": "展碁國際",
-      "date": "2026-12-18",
-      "score": 70,
-      "close": 50.0,
-      "dist_ma20": 0.74,
-      "rsi14": 47.79,
-      "quality": 70,
-      "bonus": 3,
-      "arrows": 3,
-      "signal": "BUY",
-      "details": [
-        "MACD3箭",
-        "拉回MA20",
-        "RSI52"
-      ]
-    },
-    {
-      "ticker": "1414",
-      "name": "東和",
-      "date": "2026-12-18",
-      "score": 69,
-      "close": 17.6,
-      "dist_ma20": 2.61,
-      "rsi14": 55.58,
-      "quality": 69,
-      "bonus": 4,
-      "arrows": 4,
-      "signal": "BUY",
-      "details": [
-        "MACD4箭",
-        "RSI56"
-      ]
-    },
-    {
-      "ticker": "1453",
-      "name": "大將",
-      "date": "2026-12-18",
-      "score": 69,
-      "close": 10.0,
-      "dist_ma20": 0.39,
-      "rsi14": 45.5,
-      "quality": 69,
+      "rsi14": 47.83,
+      "quality": 78,
       "bonus": 3,
       "arrows": 3,
       "signal": "BUY",
@@ -496,55 +62,109 @@
         "MACD3箭",
         "ADX25",
         "拉回MA20",
-        "RSI50"
+        "RSI48"
       ]
     },
     {
-      "ticker": "2207",
-      "name": "和泰車",
-      "date": "2026-12-18",
-      "score": 69,
-      "close": 557.0,
-      "dist_ma20": 5.51,
-      "rsi14": 59.36,
-      "quality": 69,
-      "bonus": 4,
-      "arrows": 4,
-      "signal": "BUY",
-      "details": [
-        "MACD4箭",
-        "ADX21",
-        "RSI54"
-      ]
-    },
-    {
-      "ticker": "3557",
-      "name": "嘉威",
-      "date": "2026-12-18",
-      "score": 69,
-      "close": 19.95,
-      "dist_ma20": 1.69,
-      "rsi14": 45.25,
-      "quality": 69,
+      "ticker": "5007",
+      "name": "三星",
+      "date": "2026-12-17",
+      "score": 78,
+      "close": 55.9,
+      "dist_ma20": 0.5,
+      "rsi14": 51.85,
+      "quality": 78,
       "bonus": 3,
       "arrows": 3,
       "signal": "BUY",
       "details": [
         "MACD3箭",
-        "ADX24",
+        "ADX30",
         "拉回MA20",
-        "RSI50"
+        "RSI52"
       ]
     },
     {
-      "ticker": "4943",
-      "name": "康控-KY",
-      "date": "2026-12-18",
-      "score": 69,
-      "close": 5.59,
-      "dist_ma20": 0.22,
-      "rsi14": 43.48,
-      "quality": 69,
+      "ticker": "2504",
+      "name": "國產",
+      "date": "2026-12-17",
+      "score": 74,
+      "close": 32.4,
+      "dist_ma20": 2.35,
+      "rsi14": 47.62,
+      "quality": 74,
+      "bonus": 4,
+      "arrows": 4,
+      "signal": "BUY",
+      "details": [
+        "MACD4箭",
+        "RSI48"
+      ]
+    },
+    {
+      "ticker": "1323",
+      "name": "永裕",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 22.8,
+      "dist_ma20": 2.27,
+      "rsi14": 77.27,
+      "quality": 72,
+      "bonus": 4,
+      "arrows": 4,
+      "signal": "BUY",
+      "details": [
+        "MACD4箭",
+        "ADX31"
+      ]
+    },
+    {
+      "ticker": "1438",
+      "name": "三地開發",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 20.4,
+      "dist_ma20": 0.28,
+      "rsi14": 37.88,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX50",
+        "拉回MA20",
+        "RSI38"
+      ]
+    },
+    {
+      "ticker": "1452",
+      "name": "宏益",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 9.98,
+      "dist_ma20": -0.38,
+      "rsi14": 43.14,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX46",
+        "拉回MA20",
+        "RSI43"
+      ]
+    },
+    {
+      "ticker": "1515",
+      "name": "力山",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 23.1,
+      "dist_ma20": -1.51,
+      "rsi14": 48.13,
+      "quality": 72,
       "bonus": 3,
       "arrows": 3,
       "signal": "BUY",
@@ -552,25 +172,425 @@
         "MACD3箭",
         "ADX23",
         "拉回MA20",
+        "RSI48"
+      ]
+    },
+    {
+      "ticker": "1533",
+      "name": "車王電",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 22.0,
+      "dist_ma20": 0.32,
+      "rsi14": 55.37,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX27",
+        "拉回MA20",
+        "RSI55"
+      ]
+    },
+    {
+      "ticker": "2013",
+      "name": "中鋼構",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 38.7,
+      "dist_ma20": -0.66,
+      "rsi14": 40.54,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX39",
+        "拉回MA20",
+        "RSI41"
+      ]
+    },
+    {
+      "ticker": "2303",
+      "name": "聯電",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 86.1,
+      "dist_ma20": -2.15,
+      "rsi14": 48.21,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX28",
+        "拉回MA20",
+        "RSI48"
+      ]
+    },
+    {
+      "ticker": "2308",
+      "name": "台達電",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 1035.0,
+      "dist_ma20": -2.47,
+      "rsi14": 42.88,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX27",
+        "拉回MA20",
+        "RSI43"
+      ]
+    },
+    {
+      "ticker": "2327",
+      "name": "國巨*",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 351.0,
+      "dist_ma20": 0.7,
+      "rsi14": 51.69,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX28",
+        "拉回MA20",
+        "RSI52"
+      ]
+    },
+    {
+      "ticker": "2317",
+      "name": "鴻海",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 216.0,
+      "dist_ma20": -0.05,
+      "rsi14": 47.5,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX28",
+        "拉回MA20",
+        "RSI48"
+      ]
+    },
+    {
+      "ticker": "2382",
+      "name": "廣達",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 270.5,
+      "dist_ma20": 0.72,
+      "rsi14": 43.8,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX27",
+        "拉回MA20",
+        "RSI44"
+      ]
+    },
+    {
+      "ticker": "2421",
+      "name": "建準",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 122.5,
+      "dist_ma20": 0.8,
+      "rsi14": 51.55,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX26",
+        "拉回MA20",
+        "RSI52"
+      ]
+    },
+    {
+      "ticker": "2455",
+      "name": "全新",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 311.0,
+      "dist_ma20": 0.49,
+      "rsi14": 54.78,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX30",
+        "拉回MA20",
+        "RSI55"
+      ]
+    },
+    {
+      "ticker": "2515",
+      "name": "中工",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 9.35,
+      "dist_ma20": -2.12,
+      "rsi14": 42.13,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX29",
+        "拉回MA20",
+        "RSI42"
+      ]
+    },
+    {
+      "ticker": "3034",
+      "name": "聯詠",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 433.5,
+      "dist_ma20": -1.42,
+      "rsi14": 45.81,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX25",
+        "拉回MA20",
         "RSI46"
       ]
     },
     {
-      "ticker": "6581",
-      "name": "鋼聯",
-      "date": "2026-12-18",
-      "score": 69,
-      "close": 109.5,
-      "dist_ma20": 1.2,
-      "rsi14": 55.06,
-      "quality": 69,
-      "bonus": 2,
-      "arrows": 2,
+      "ticker": "3481",
+      "name": "群創",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 32.05,
+      "dist_ma20": -2.29,
+      "rsi14": 48.76,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
       "signal": "BUY",
       "details": [
+        "MACD3箭",
         "ADX24",
         "拉回MA20",
+        "RSI49"
+      ]
+    },
+    {
+      "ticker": "3550",
+      "name": "聯穎",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 16.1,
+      "dist_ma20": 0.97,
+      "rsi14": 52.69,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX22",
+        "拉回MA20",
         "RSI53"
+      ]
+    },
+    {
+      "ticker": "3576",
+      "name": "聯合再生",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 14.2,
+      "dist_ma20": -1.56,
+      "rsi14": 48.3,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX24",
+        "拉回MA20",
+        "RSI48"
+      ]
+    },
+    {
+      "ticker": "3714",
+      "name": "富采",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 74.6,
+      "dist_ma20": 0.52,
+      "rsi14": 54.39,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX26",
+        "拉回MA20",
+        "RSI54"
+      ]
+    },
+    {
+      "ticker": "4915",
+      "name": "致伸",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 42.95,
+      "dist_ma20": -0.49,
+      "rsi14": 47.7,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX24",
+        "拉回MA20",
+        "RSI48"
+      ]
+    },
+    {
+      "ticker": "4935",
+      "name": "茂林-KY",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 26.8,
+      "dist_ma20": 0.23,
+      "rsi14": 44.22,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX27",
+        "拉回MA20",
+        "RSI44"
+      ]
+    },
+    {
+      "ticker": "5234",
+      "name": "達興材料",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 213.5,
+      "dist_ma20": -2.56,
+      "rsi14": 47.49,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX28",
+        "拉回MA20",
+        "RSI47"
+      ]
+    },
+    {
+      "ticker": "6176",
+      "name": "瑞儀",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 73.4,
+      "dist_ma20": -0.6,
+      "rsi14": 47.4,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX28",
+        "拉回MA20",
+        "RSI47"
+      ]
+    },
+    {
+      "ticker": "6412",
+      "name": "群電",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 51.5,
+      "dist_ma20": 0.94,
+      "rsi14": 49.53,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX23",
+        "拉回MA20",
+        "RSI50"
+      ]
+    },
+    {
+      "ticker": "6451",
+      "name": "訊芯-KY",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 210.5,
+      "dist_ma20": 0.1,
+      "rsi14": 54.7,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX28",
+        "拉回MA20",
+        "RSI55"
+      ]
+    },
+    {
+      "ticker": "6914",
+      "name": "阜爾運通",
+      "date": "2026-12-17",
+      "score": 72,
+      "close": 106.5,
+      "dist_ma20": 0.38,
+      "rsi14": 50.0,
+      "quality": 72,
+      "bonus": 3,
+      "arrows": 3,
+      "signal": "BUY",
+      "details": [
+        "MACD3箭",
+        "ADX32",
+        "拉回MA20",
+        "RSI50"
       ]
     }
   ]
